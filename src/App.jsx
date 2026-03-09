@@ -22,7 +22,6 @@ const LYRIC_POOL = [
   // MFÖ
   { id: "sakin",     line: "Sakın gelme sözlerim kayıp",                               source: "MFÖ" },
   { id: "ayip",      line: "Ayıp ediyorum kendime",                                     source: "MFÖ" },
-  { id: "sizi",      line: "Bir sızı var içimde ölesim tuttu",                         source: "MFÖ" },
   { id: "gurul",     line: "Yaşıyorum gürül gürül kaç gündür",                        source: "MFÖ" },
   { id: "lodos",     line: "Lodosum tuttu poyrazım soğuk",                             source: "MFÖ" },
   { id: "teoride",   line: "Teoride desen zehir gibi, pratik dersen sallanmakta",     source: "MFÖ" },
